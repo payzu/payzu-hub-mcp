@@ -1,0 +1,49 @@
+{
+  "name": "@payzu/mcp-hub",
+  "version": "0.1.0",
+  "description": "MCP server for the PayZu Conta Hub (business account) API: Pix charges, withdrawals, transfers, deposits, statement, Pix keys, disputes and webhooks.",
+  "type": "module",
+  "bin": {
+    "payzu-mcp-hub": "dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "payzu",
+    "pix",
+    "banking",
+    "business-account"
+  ],
+  "homepage": "https://docs.payzu.com.br/docs/conta-hub/sobre",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.0",
+    "axios": "^1.23.0",
+    "envalid": "^8.1.1"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc && node scripts/build.mjs src/index.ts",
+    "start": "node dist/index.js",
+    "test": "node test/smoke.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "esbuild": "^0.28.0",
+    "typescript": "^5.6.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/payzu/payzu-hub-mcp.git"
+  }
+}
